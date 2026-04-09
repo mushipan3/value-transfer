@@ -1,0 +1,43 @@
+secure_services:
+  - family: wallet
+    entries:
+      - id: 200
+        type: custom
+        function: vt_sec_wallet_init
+        args: 0
+      - id: 201
+        type: custom
+        function: vt_sec_get_pubkey
+        args: 1
+      - id: 202
+        type: custom
+        function: vt_sec_generate_token
+        args: 5
+      - id: 203
+        type: custom
+        function: vt_sec_prepare_transfer
+        args: 2
+      - id: 204
+        type: custom
+        function: vt_sec_receive_token
+        args: 1
+      - id: 205
+        type: custom
+        function: vt_sec_burn_token
+        args: 1
+      - id: 206
+        type: custom
+        function: vt_sec_abort_transfer
+        args: 1
+      - id: 207
+        type: custom
+        function: vt_sec_list_tokens
+        args: 2
+      - id: 208
+        type: custom
+        function: vt_sec_get_token
+        args: 2
+      - id: 209
+        type: custom
+        function: vt_sec_get_balance
+        args: 1
